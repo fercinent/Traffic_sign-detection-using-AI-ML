@@ -1,0 +1,59 @@
+ClassId,Name
+0,Speed limit (5km/h)
+1,Speed limit (15km/h)
+2,Speed limit (30km/h)
+3,Speed limit (40km/h)
+4,Speed limit (50km/h)
+5,Speed limit (60km/h)
+6,Speed limit (70km/h)
+7,Speed limit (80km/h)
+8,Dont Go straight or left
+9,Dont Go straight or right
+10,Dont Go straight
+11,Dont Go left
+12,Dont Go left or right
+13,Dont Go right
+14,Dont overtake from left
+15,No U-turn
+16,No car
+17,No horn
+18,Speed limit (40km/h)
+19,Speed limit (50km/h)
+20,Speed limit (60km/h)
+21,Go straight
+22,Go left
+23,Go right
+24,Go left or straight
+25,Go right or straight
+26,Keep left
+27,Keep right
+28,Roundabout mandatory
+29,Horn mandatory
+30,Zigzag curve
+31,Slow down
+32,Narrow road
+33,Unknown
+34,Dangerous curve to the left
+35,Dangerous curve to the right
+36,Dangerous curve
+37,Ill-conditioned road
+38,Under construction
+39,Slippery road
+40,Cycle crossing
+41,Pedestrian crossing
+42,Children crossing
+43,Train crossing
+44,School crossing
+45,No entry
+46,Stop
+47,No entry
+48,Give way
+49,No stopping
+50,No standing
+51,No entry
+52,Handicap crossing
+53,No parking
+54,No parking (one day)
+55,Speed limit (80km/h)
+56,Parking
+57,Speed limit (40km/h)
